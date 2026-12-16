@@ -1,3 +1,3 @@
-# Wassalny Preview
+# Wassalny
 
-Public demo preview of the Wassalny tuk tuk app UI with sample data only. No backend, no real data, no secrets. The real code lives in private repositories.
+Live web app for Wassalny tuk tuk ride-hailing in Istunha. Frontend build only; data is stored via the hosted API. Source code lives in private repositories.
