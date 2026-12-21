@@ -1,2 +1,2 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./BONi_xQ6.js","./entry.ChWAxEnm.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./BONi_xQ6.js","./entry.DLpospjl.css"])))=>i.map(i=>d[i]);
 import{C as e,D as t}from"#entry";var n=e(`SplashScreen`,{web:()=>t(()=>import(`./BONi_xQ6.js`).then(e=>new e.SplashScreenWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as SplashScreen};
