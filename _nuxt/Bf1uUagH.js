@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./X3qCrbO7.js","./Xw-lmErm.js","./entry.C88cFH-3.css"])))=>i.map(i=>d[i]);
+import{et as e,q as t}from"#entry";var n=t(`Preferences`,{web:()=>e(()=>import(`./X3qCrbO7.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{n as Preferences};
