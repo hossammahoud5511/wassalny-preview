@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DSAKVQuf.js","./entry.Dw_6SNfN.css"])))=>i.map(i=>d[i]);
+import{Q as e,at as t}from"#entry";var n=e(`Preferences`,{web:()=>t(()=>import(`./DSAKVQuf.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Preferences};

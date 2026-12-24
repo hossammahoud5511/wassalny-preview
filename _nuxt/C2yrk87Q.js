@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./CBI5NOvt.js","./entry.BD_DjgQ_.css"])))=>i.map(i=>d[i]);
-import{T as e,x as t}from"#entry";var n=t(`App`,{web:()=>e(()=>import(`./CBI5NOvt.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as App};

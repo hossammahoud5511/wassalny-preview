@@ -1,1 +1,0 @@
-import{x as e}from"#entry";var t;{let e=t||={};e.Dark=`DARK`,e.Light=`LIGHT`,e.Default=`DEFAULT`}var n;{let e=n||={};e.None=`NONE`,e.Slide=`SLIDE`,e.Fade=`FADE`}var r=n,i=t,a=e(`StatusBar`);export{n as Animation,a as StatusBar,r as StatusBarAnimation,i as StatusBarStyle,t as Style};

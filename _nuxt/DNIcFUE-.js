@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./TWmt0XAG.js","./entry.BD_DjgQ_.css"])))=>i.map(i=>d[i]);
-import{T as e,x as t}from"#entry";var n=t(`SplashScreen`,{web:()=>e(()=>import(`./TWmt0XAG.js`).then(e=>new e.SplashScreenWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as SplashScreen};
