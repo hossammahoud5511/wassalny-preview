@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./CbeaKdOK.js","./entry.B9EvffTL.css"])))=>i.map(i=>d[i]);
+import{rt as e,ut as t}from"#entry";var n=e(`Preferences`,{web:()=>t(()=>import(`./CbeaKdOK.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Preferences};
