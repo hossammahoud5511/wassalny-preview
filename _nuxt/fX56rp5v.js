@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./BDIAuSqL.js","./entry.3LMS6prI.css"])))=>i.map(i=>d[i]);
+import{dt as e,it as t}from"#entry";var n=t(`Preferences`,{web:()=>e(()=>import(`./BDIAuSqL.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Preferences};

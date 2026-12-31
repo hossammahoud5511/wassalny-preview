@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./BI2MUPNI.js","./entry.3LMS6prI.css"])))=>i.map(i=>d[i]);
+import{dt as e,it as t}from"#entry";var n=t(`App`,{web:()=>e(()=>import(`./BI2MUPNI.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as App};
